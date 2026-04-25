@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Ollama_SAGHIRHiba</string>
+    <string name="prompt_hint">Entrez votre prompt ici...</string>
+    <string name="send_button">Envoyer</string>
+    <string name="response_placeholder">La réponse apparaîtra ici...</string>
+    <string name="generating">Génération en cours...</string>
+    <string name="empty_prompt_error">Veuillez entrer un prompt</string>
+    <string name="connection_failure">Échec de la connexion : %s</string>
+    <string name="error_code">Erreur: %d</string>
+</resources>
